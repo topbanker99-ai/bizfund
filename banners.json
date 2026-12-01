@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "bizinfo",
   "note": "pinned는 손으로 관리하는 고정 배너입니다. feed는 GitHub Actions가 기업마당 API에서 매일 갱신합니다. 화면에는 pinned 먼저, 그다음 feed 순으로 최대 5개를 보여줍니다.",
   "pinned": [
@@ -32,34 +32,34 @@
     {
       "tag": "마감 D-1",
       "tagType": "urgent",
-      "title": "[경북] 포항시 2026년 소상공인 대상 무료 택시지붕광고 참여업체 추가모집 공고",
-      "sub": "경상북도 · 신청 마감 2026.11.30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127287",
-      "until": "2026-11-30"
+      "title": "[충북] 청주시 2026년 소상공인 출산 지원사업 참여자 추가 모집 공고",
+      "sub": "충청북도 · 신청 마감 2026.12.01",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128141",
+      "until": "2026-12-01"
     },
     {
       "tag": "마감 D-1",
       "tagType": "urgent",
-      "title": "[경북] 봉화군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-      "sub": "경상북도 · 신청 마감 2026.11.30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126215",
-      "until": "2026-11-30"
+      "title": "[충남] 예산군 2026년 하반기 소상공인 이차보전금 지원신청 공고",
+      "sub": "충청남도 · 신청 마감 2026.12.01",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127997",
+      "until": "2026-12-01"
     },
     {
-      "tag": "마감 D-1",
+      "tag": "마감 D-3",
       "tagType": "urgent",
-      "title": "[경북] 예천군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-      "sub": "경상북도 · 신청 마감 2026.11.30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126212",
-      "until": "2026-11-30"
+      "title": "[경남] 의령군 2026년 7차 소상공인 디지털 인프라 지원 사업 공고",
+      "sub": "경상남도 · 신청 마감 2026.12.03",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128176",
+      "until": "2026-12-03"
     },
     {
-      "tag": "마감 D-1",
+      "tag": "마감 D-4",
       "tagType": "urgent",
-      "title": "2026년 영세 소상공인 중소금융권 금융비용 지원사업 재공고",
-      "sub": "전남광주통합특별시 · 신청 마감 2026.11.30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122952",
-      "until": "2026-11-30"
+      "title": "2027년 국산 임산물 판로 확대를 위한 공영홈쇼핑 방송입점 지원사업 업체 모집 공고",
+      "sub": "산림청 · 신청 마감 2026.12.04",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128109",
+      "until": "2026-12-04"
     }
   ]
 }
