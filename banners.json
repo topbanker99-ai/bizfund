@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "bizinfo",
   "note": "pinned는 손으로 관리하는 고정 배너입니다. feed는 GitHub Actions가 기업마당 API에서 매일 갱신합니다. 화면에는 pinned 먼저, 그다음 feed 순으로 최대 5개를 보여줍니다.",
   "pinned": [
@@ -32,21 +32,13 @@
     {
       "tag": "마감 D-1",
       "tagType": "urgent",
-      "title": "[경남] 의령군 2026년 7차 소상공인 디지털 인프라 지원 사업 공고",
-      "sub": "경상남도 · 신청 마감 2026.12.03",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128176",
-      "until": "2026-12-03"
-    },
-    {
-      "tag": "마감 D-2",
-      "tagType": "urgent",
       "title": "2027년 국산 임산물 판로 확대를 위한 공영홈쇼핑 방송입점 지원사업 업체 모집 공고",
       "sub": "산림청 · 신청 마감 2026.12.04",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128109",
       "until": "2026-12-04"
     },
     {
-      "tag": "마감 D-6",
+      "tag": "마감 D-5",
       "tagType": "urgent",
       "title": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
       "sub": "중소벤처기업부 · 신청 마감 2026.12.08",
@@ -54,11 +46,19 @@
       "until": "2026-12-08"
     },
     {
-      "tag": "마감 D-8",
-      "tagType": "",
+      "tag": "마감 D-7",
+      "tagType": "urgent",
       "title": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
       "sub": "중소벤처기업부 · 신청 마감 2026.12.10",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128188",
+      "until": "2026-12-10"
+    },
+    {
+      "tag": "마감 D-7",
+      "tagType": "urgent",
+      "title": "[울산] 2026년 소상공인 산재보험료 지원사업 공고",
+      "sub": "울산광역시 · 신청 마감 2026.12.10",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121777",
       "until": "2026-12-10"
     }
   ]
