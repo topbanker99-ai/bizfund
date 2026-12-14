@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "bizinfo",
   "note": "pinned는 손으로 관리하는 고정 배너입니다. feed는 GitHub Actions가 기업마당 API에서 매일 갱신합니다. 화면에는 pinned 먼저, 그다음 feed 순으로 최대 5개를 보여줍니다.",
   "pinned": [
@@ -30,7 +30,7 @@
   ],
   "feed": [
     {
-      "tag": "마감 D-3",
+      "tag": "마감 D-2",
       "tagType": "urgent",
       "title": "[서울] 2027년 1차 소상공인 민간아이돌봄서비스 이용 가구 모집 공고",
       "sub": "서울특별시 · 신청 마감 2026.12.15",
@@ -40,25 +40,25 @@
     {
       "tag": "마감 D-3",
       "tagType": "urgent",
-      "title": "[부산] 소상공인 에너지바우처 지급 시행 수정 공고",
-      "sub": "부산광역시 · 신청 마감 2026.12.15",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127770",
-      "until": "2026-12-15"
-    },
-    {
-      "tag": "마감 D-4",
-      "tagType": "urgent",
       "title": "[충남] 2026년 프랜차이즈 가맹 소상공인 법률 지원사업 모집 공고",
       "sub": "충청남도 · 신청 마감 2026.12.16",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128298",
       "until": "2026-12-16"
     },
     {
-      "tag": "마감 D-6",
+      "tag": "마감 D-5",
       "tagType": "urgent",
       "title": "2026년 소상공인 온라인쇼핑몰 판매지원 참여기업 추가 모집 공고",
       "sub": "중소벤처기업부 · 신청 마감 2026.12.18",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128295",
+      "until": "2026-12-18"
+    },
+    {
+      "tag": "마감 D-5",
+      "tagType": "urgent",
+      "title": "[충북] 2026년 4분기 청년 소상공인 창업응원금 지원 참여자 모집 공고",
+      "sub": "충청북도 · 신청 마감 2026.12.18",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126978",
       "until": "2026-12-18"
     }
   ]
