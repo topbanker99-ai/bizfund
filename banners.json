@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "bizinfo",
   "note": "pinned는 손으로 관리하는 고정 배너입니다. feed는 GitHub Actions가 기업마당 API에서 매일 갱신합니다. 화면에는 pinned 먼저, 그다음 feed 순으로 최대 5개를 보여줍니다.",
   "pinned": [
@@ -30,15 +30,7 @@
   ],
   "feed": [
     {
-      "tag": "마감 D-1",
-      "tagType": "urgent",
-      "title": "[제주] 서귀포시 2026년 소상공인 출산급여 지원사업 공고",
-      "sub": "제주특별자치도 · 신청 마감 2026.12.20",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126296",
-      "until": "2026-12-20"
-    },
-    {
-      "tag": "마감 D-4",
+      "tag": "마감 D-3",
       "tagType": "urgent",
       "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
       "sub": "중소벤처기업부 · 신청 마감 2026.12.23",
@@ -46,7 +38,7 @@
       "until": "2026-12-23"
     },
     {
-      "tag": "마감 D-5",
+      "tag": "마감 D-4",
       "tagType": "urgent",
       "title": "[충남] 금산군 2026년 소상공인 노후시설 개선 사업 공고",
       "sub": "충청남도 · 신청 마감 2026.12.24",
@@ -54,11 +46,19 @@
       "until": "2026-12-24"
     },
     {
-      "tag": "마감 D-12",
+      "tag": "마감 D-11",
       "tagType": "",
       "title": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
       "sub": "부산광역시 · 신청 마감 2026.12.31",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+      "until": "2026-12-31"
+    },
+    {
+      "tag": "마감 D-11",
+      "tagType": "",
+      "title": "[경북] 예천군 2027년 소상공인 경영안정 지원사업 공고",
+      "sub": "경상북도 · 신청 마감 2026.12.31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128355",
       "until": "2026-12-31"
     }
   ]
