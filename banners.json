@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "bizinfo",
   "note": "pinned는 손으로 관리하는 고정 배너입니다. feed는 GitHub Actions가 기업마당 API에서 매일 갱신합니다. 화면에는 pinned 먼저, 그다음 feed 순으로 최대 5개를 보여줍니다.",
   "pinned": [
@@ -35,7 +35,7 @@
       "title": "[서울] 관악구 2027년 상반기 중소기업육성기금 융자지원 계획 공고",
       "sub": "서울특별시",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128632",
-      "until": "2027-01-15"
+      "until": "2027-01-16"
     },
     {
       "tag": "지원사업",
@@ -43,7 +43,7 @@
       "title": "[경남] 2026년 소상공인 상생보험 지원사업(경남 소규모 음식점 화재배상책임 단체보험) 안내 공고",
       "sub": "경상남도",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128611",
-      "until": "2027-01-15"
+      "until": "2027-01-16"
     },
     {
       "tag": "지원사업",
@@ -51,7 +51,7 @@
       "title": "2027년 소상공인 고용보험료 지원사업 공고",
       "sub": "중소벤처기업부",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128605",
-      "until": "2027-01-15"
+      "until": "2027-01-16"
     },
     {
       "tag": "지원사업",
@@ -59,7 +59,7 @@
       "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
       "sub": "중소벤처기업부",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
-      "until": "2027-01-15"
+      "until": "2027-01-16"
     }
   ]
 }
